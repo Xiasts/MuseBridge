@@ -1,0 +1,16 @@
+MuseBridge
+Copyright 2026 MuseBridge Contributors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product includes software derived from:
+
+1. MuseDive for Android
+   https://github.com/notef-neighbor/musedive-android
+   Copyright 2026 notef
+   Licensed under the Apache License, Version 2.0.
+
+2. Muse Gadget SDK
+   https://github.com/facebookincubator/muse-gadget-sdk
+   Copyright (c) Meta Platforms, Inc. and affiliates
+   Licensed under the Apache License, Version 2.0.

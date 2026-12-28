@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MuseBridge</string>
+    <string name="a11y_label">MuseBridge Screen Control</string>
+    <string name="a11y_summary">Allow your Muse to read the screen and tap, swipe, or type on request</string>
+    <string name="a11y_description">MuseBridge only runs accessibility actions requested by your paired Meta Muse when connected and not paused.</string>
+
+    <string name="channel_link">Link Status</string>
+    <string name="channel_talk">Voice &amp; Activity</string>
+    <string name="channel_result">Task Results</string>
+
+    <string name="link_off">MuseBridge Disconnected</string>
+    <string name="link_not_paired">Not paired yet</string>
+    <string name="link_connecting">Connecting to Muse…</string>
+    <string name="link_ready">Connected to Muse</string>
+    <string name="link_retrying">Reconnecting…</string>
+    <string name="link_retrying_reason">Reason: %1$s</string>
+    <string name="link_pair_again">Credentials expired, please pair again</string>
+    <string name="link_paused">Remote control paused</string>
+
+    <string name="action_talk">Talk</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_quit">Disconnect</string>
+    <string name="action_stop">Stop Now</string>
+
+    <string name="work_working">Muse is operating the phone…</string>
+    <string name="work_working_body">Tap Stop Now at any time to interrupt</string>
+
+    <string name="result_reply_title">Muse Reply</string>
+    <string name="result_done">Done</string>
+    <string name="result_done_body">Muse finished the phone task</string>
+    <string name="result_stopped">Stopped</string>
+    <string name="result_stopped_body">The phone task was stopped</string>
+
+    <string name="payment_stop_title">Sensitive screen detected — control paused</string>
+    <string name="payment_stop_body">MuseBridge paused remote control for your safety. Tap to resume once you leave the payment screen.</string>
+
+    <string name="talk_idle">Idle</string>
+    <string name="talk_preparing">Preparing microphone…</string>
+    <string name="talk_listening">Listening…</string>
+    <string name="talk_sending">Sending voice…</string>
+    <string name="talk_thinking">Muse is thinking…</string>
+    <string name="talk_answering">Speaking reply…</string>
+    <string name="talk_no_mic">Microphone permission required</string>
+    <string name="talk_not_connected">Not connected to Muse yet</string>
+    <string name="talk_nothing_heard">Did not hear speech, try again</string>
+    <string name="talk_failed">Voice turn failed</string>
+
+    <string name="pair_title">MuseBridge Pairing</string>
+    <string name="mac_title">Advertising over Bluetooth LE</string>
+
+    <string name="tile_label">MuseBridge</string>
+    <string name="tile_active">Control Active</string>
+    <string name="tile_paused">Control Paused</string>
+</resources>
