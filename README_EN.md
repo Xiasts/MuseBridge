@@ -57,6 +57,16 @@ Get the latest binaries from [GitHub Releases](https://github.com/Xiasts/MuseBri
 
 ---
 
+## How It Works
+
+The workflow is split into a one-time Bluetooth handoff on Windows and standalone daily use on Android:
+
+1. **Windows issues the credentials**: The official Muse App requires Bluetooth for first-time device pairing and cannot pair with itself on the same phone. The Windows app uses WinRT BLE to temporarily advertise as `MG-WIN`, completes the encrypted pairing handshake and `/fetch_vms` check, and renders the credentials as an in-memory QR code.
+2. **Android takes over**: The Android client scans the QR code offline and stores the credentials in Android Keystore. After that, the PC and Bluetooth are no longer needed and your PC name can be restored immediately.
+3. **Accessibility execution and safety**: The phone maintains an encrypted Noise connection directly to Muse Cloud. Commands such as reading the screen, tapping, swiping, typing, taking screenshots, or opening apps run locally via Android's Accessibility Service, and replies are spoken via local TTS. Remote control pauses automatically on sensitive payment and banking screens.
+
+---
+
 ## Highlights
 
 - **Windows Companion** (`desktop/`): native WinRT BLE pairing, one-click hostname backup and restore, crisp SVG QR code, live protocol logs and diagnostics, memory-only credential handling.
