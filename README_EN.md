@@ -31,6 +31,50 @@ Download the latest release assets from [GitHub Releases](https://github.com/Xia
 - **Windows**: `MuseBridge-Windows-v0.1.0-win-x64.zip` — unzip and double-click `MuseBridge.Desktop.exe` (self-contained, no `.NET` install needed; requires Windows 11 WebView2 Runtime, built into Win11).
 - **Android**: `MuseBridge-Android-v0.1.0-release.apk` — install on Android 8.0+ (API 26+).
 
+---
+
+## How to Use (Step-by-Step)
+
+### Prerequisites
+1. **Update Official Muse App**: On Android 14+, make sure **Muse from Meta** is version **≥ `21.0.0.28.138`** (earlier versions have a BLE chunk-size bug), and enable **Developer Mode / Community Gadgets** in its settings.
+2. **Get an SDK Token**: Sign in at [gadgets.muse.ai/settings/sdk-tokens](https://gadgets.muse.ai/settings/sdk-tokens) and create a token starting with `mgst_`.
+3. **Turn on Bluetooth**: Enable Bluetooth on both your Windows 11 PC and your Android phone (no USB cable or ADB required).
+
+### Step 1: Temporarily Rename PC to `MG-WIN` (First-Time Only)
+1. Unzip `MuseBridge-Windows-v0.1.0-win-x64.zip` and double-click `MuseBridge.Desktop.exe`.
+2. Check the top environment strip to verify Bluetooth is **On** and **BLE Peripheral: Ready**.
+3. If your PC name does not start with `MG-`, click **"Switch to MG-WIN"** on the left (your original PC name is backed up automatically), approve the UAC prompt, and **reboot once**.
+
+### Step 2: Wireless BLE Pairing on Windows
+1. Reopen `MuseBridge.Desktop.exe`, paste your `mgst_` SDK Token, and click **"Start Wireless Pairing"**.
+2. Open the official **Muse App** on Android → **Devices → Add Device**, and pick **`MG-WIN`**.
+3. When the Wi-Fi screen appears, tap **`Use current connection`**.
+4. Within ~10 seconds, the Windows workbench verifies your credentials via `/fetch_vms` and renders a crisp vector QR code (click **"Enlarge QR"** for a larger modal, or export `muse-pairing.json` as an optional backup).
+
+### Step 3: Scan QR Offline on Android
+1. Install and open **MuseBridge** on Android, then tap **"Scan Pairing QR"** (100% offline decoding, no Google Play Services required; tap the preview to focus).
+2. Point at the QR code on your Windows screen. Once verified, MuseBridge automatically connects over Noise and registers with Muse Cloud.
+3. When the Home status turns **"Connected to Muse"**, refresh the Devices list in the official Muse App — your phone will appear online.
+
+### Step 4: Permissions & Daily Usage
+1. Open the **Permissions** tab in MuseBridge Android and enable:
+   - **Accessibility Control**: lets Muse read screen structure and tap, swipe, type, or take screenshots;
+   - **Background Keep-Alive**: ignore battery optimizations so Android does not drop the connection when locked;
+   - **Notifications & Microphone**: for status controls and voice turns;
+   - **Sensitive Screen Auto-Pause** (enabled by default): automatically pauses remote control on Alipay, WeChat Pay, UnionPay, banking apps, and PayPay.
+2. **Floating Microphone Button**: Once Accessibility is on, a draggable circular microphone button appears on the screen edge (toggle visibility anytime in **Home** or **Logs & Settings**; long-press ~0.5s to hide):
+   - **Blue**: Idle — tap to start speaking;
+   - **Red**: Listening — speak, then pause or tap again to send immediately;
+   - **Amber**: Thinking — waiting for Muse to reply;
+   - **Green**: Speaking — reading Muse's reply aloud via system TTS (tap to interrupt and start a new turn).
+3. **Restore Your PC Name**: Once your phone is online, click **"Restore Original Name"** on the left panel of the Windows workbench and reboot. **Daily usage runs purely over your phone's network — no PC app or Bluetooth needed afterward.**
+
+### Quick Troubleshooting
+- **Muse App cannot see `MG-WIN`?** Make sure you rebooted after renaming to `MG-WIN`, Bluetooth is on, and Community Gadgets / Developer Mode is enabled in the Muse App.
+- **QR takes long to focus?** Click **"Enlarge QR"** on Windows and tap the camera preview on Android to lock focus, or use **Export JSON** + **Import Pairing File (.json)**.
+- **No spoken audio during green state?** Check media volume and verify an active TTS engine is selected under Android **Settings → Accessibility → Text-to-speech output**.
+- **Language & Theme?** Use the top-right **中 / EN** and **Light / Dark** buttons on both Windows and Android.
+
 ### Verified Real-Device Baseline
 | Platform | Requirement | Verified Hardware |
 | :--- | :--- | :--- |
