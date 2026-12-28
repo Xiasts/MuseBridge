@@ -18,7 +18,7 @@ Get the latest binaries from [GitHub Releases](https://github.com/Xiasts/MuseBri
 ## How to Use
 
 ### Before You Start
-1. Update the official **Muse from Meta** app to `21.0.0.28.138` or newer on Android 14+, and enable Developer Mode and Community Gadgets in its settings.
+1. Update the official **Muse from Meta** app to a recent build (verified on `21.0.0.28.138`) on Android 14+, and enable Developer Mode and Community Gadgets in its settings.
 2. Create an SDK token starting with `mgst_` at [gadgets.muse.ai/settings/sdk-tokens](https://gadgets.muse.ai/settings/sdk-tokens).
 3. Turn on Bluetooth on both your PC and phone.
 
@@ -69,7 +69,7 @@ Get the latest binaries from [GitHub Releases](https://github.com/Xiasts/MuseBri
 | Component | Requirement | Tested On |
 | :--- | :--- | :--- |
 | Windows Companion | Windows 10 2004+ / Windows 11 with BLE Peripheral support | Windows 11 23H2 + Intel AX211 stock driver `22.250.0.2` |
-| Official Muse App | Android ≥ `21.0.0.28.138`, or iOS / Android ≤ 13 | OnePlus Ace 3 + Muse App `21.0.0.28.138` |
+| Official Muse App | Recent Android build (verified on `21.0.0.28.138`), or iOS / Android ≤ 13 | OnePlus Ace 3 + Muse App `21.0.0.28.138` |
 | MuseBridge Android | Android 8.0+ | OnePlus Ace 3 / ColorOS Android 14+ |
 
 > Windows native BLE advertises your PC hostname, and the official Muse App currently filters by `MG-` or `MuseGadget`, which is why first-time pairing temporarily renames the PC to `MG-WIN`. See [docs/WINDOWS_PAIRING_GUIDE.md](docs/WINDOWS_PAIRING_GUIDE.md).

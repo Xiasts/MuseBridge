@@ -18,7 +18,7 @@
 ## 使用说明
 
 ### 配对前准备
-1. 将手机上的官方 **Muse from Meta** 更新至 `21.0.0.28.138` 或更高版本，并在其设置中开启开发者模式和允许社区设备。
+1. 将手机上的官方 **Muse from Meta** 更新至较新版本（实测 `21.0.0.28.138` 可用），并在其设置中开启开发者模式和允许社区设备。
 2. 登录 [gadgets.muse.ai/settings/sdk-tokens](https://gadgets.muse.ai/settings/sdk-tokens) 生成一条 `mgst_` 开头的 SDK Token。
 3. 打开电脑和手机的蓝牙。
 
@@ -69,7 +69,7 @@
 | 端 | 最低要求 | 实测环境 |
 | :--- | :--- | :--- |
 | Windows 伴侣端 | Windows 10 2004+ / Windows 11 且支持 BLE 外设模式 | Windows 11 23H2 + Intel AX211 原装驱动 `22.250.0.2` |
-| 官方 Muse App | Android ≥ `21.0.0.28.138`，或 iOS / Android ≤ 13 | 一加 Ace 3 + Muse App `21.0.0.28.138` |
+| 官方 Muse App | 较新版本 Android Muse App（实测 `21.0.0.28.138`），或 iOS / Android ≤ 13 | 一加 Ace 3 + Muse App `21.0.0.28.138` |
 | MuseBridge Android | Android 8.0 及以上 | 一加 Ace 3 / ColorOS Android 14+ |
 
 > Windows 原生蓝牙广播名绑定系统电脑名，而官方 Muse App 目前按名称前缀 `MG-` 或 `MuseGadget` 过滤扫描结果，因此首次配对需要临时改名 `MG-WIN`。详见 [docs/WINDOWS_PAIRING_GUIDE.md](docs/WINDOWS_PAIRING_GUIDE.md)。

@@ -1,7 +1,7 @@
 # MuseDive Windows + Redesigned Android 项目调研与重启手册
 
 > **当前状态：阻塞已解除，正式启动 MuseBridge 双端开发（2026-12-28）**  
-> **最新实测日期：2026-12-28**（Android Muse App `21.0.0.28.138` 已修复 514 字节写入 Bug，本机 Windows 11 + 一加 Ace 3 在 11 秒内 6/6 步一次通关；正式项目文档见 [README.md](file:///d:/code/codenew/muse/README.md) 与 [ARCHITECTURE.md](file:///d:/code/codenew/muse/docs/ARCHITECTURE.md)）  
+> **最新实测日期：2026-12-28**（上游 [muse-gadget-sdk#51](https://github.com/meta/muse-gadget-sdk/issues/51) 已于 2026-10-04 关闭修复 514 字节写入 Bug；升级到新版 Android Muse App `21.0.0.28.138` 后，本机 Windows 11 + 一加 Ace 3 在 11 秒内 6/6 步一次通关；正式项目文档见 [README.md](file:///d:/code/codenew/muse/README.md) 与 [ARCHITECTURE.md](file:///d:/code/codenew/muse/docs/ARCHITECTURE.md)）  
 > **参考开源项目：**
 > - 协议与功能基准：[notef-neighbor/musedive-android](https://github.com/notef-neighbor/musedive-android)（Apache-2.0）
 > - 上游官方 SDK：[facebookincubator/muse-gadget-sdk](https://github.com/facebookincubator/muse-gadget-sdk)（Apache-2.0）

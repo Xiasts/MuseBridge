@@ -6,7 +6,7 @@ MuseBridge 由两个相互解耦但无缝衔接的应用组成，通过**一次�
 
 ```mermaid
 flowchart LR
-    PhoneMuse["官方 Muse App\n(Android >= 21.0.0.28.138 / iOS)"]
+    PhoneMuse["官方 Muse App\n(Android 实测 21.0.0.28.138 / iOS)"]
     WinApp["MuseBridge Windows 工作台\n(.NET 9 + WinRT BLE + WebView2)"]
     MuseCloud["Meta Muse 云端\napi.muse.ai / hatch.metaaivm.com"]
     AndroidApp["MuseBridge Android 客户端\n(Kotlin + Compose + Accessibility)"]
@@ -48,7 +48,7 @@ flowchart LR
 3. **`pairing_client_hello`**：完成 P-256 ECDH 密钥协商与 HKDF-SHA256 会话密钥派生，返回 `pairing_ready`。
 4. **`pairing_client_finished`**：解密校验后返回加密的 `pairing_confirmed`（附带用户输入的 `sdk_token`）。
 5. **`wifi_scan`**：返回虚拟扫描结果，引导手机界面出现 **`Use current connection`**。
-6. **`provision_v2` → `/fetch_vms` 验真**：接收手机分片写入（Android Muse App `21.0.0.28.138+` 为 `512B + 512B + 504B` 共 3 片），解密得到凭证并实时向 `api_url_v2/fetch_vms` 验真，成功后回传加密 `auth_ok`。
+6. **`provision_v2` → `/fetch_vms` 验真**：接收手机分片写入（实测新版 Android Muse App `21.0.0.28.138` 为 `512B + 512B + 504B` 共 3 片），解密得到凭证并实时向 `api_url_v2/fetch_vms` 验真，成功后回传加密 `auth_ok`。
 
 ---
 
