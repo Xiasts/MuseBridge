@@ -104,6 +104,12 @@ For signed Release builds, set `MUSEBRIDGE_STORE_FILE`, `MUSEBRIDGE_STORE_PASSWO
 
 ---
 
+## Community
+
+Discussion and feedback are welcome on the [LINUX DO](https://linux.do) community.
+
+---
+
 ## License
 
 Licensed under **Apache License 2.0** — see [LICENSE](LICENSE), [NOTICE](NOTICE), and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Protocol core and accessibility engine are derived from [notef-neighbor/musedive-android](https://github.com/notef-neighbor/musedive-android) and [facebookincubator/muse-gadget-sdk](https://github.com/facebookincubator/muse-gadget-sdk); all UI, offline QR scanning, and icons are original implementations.

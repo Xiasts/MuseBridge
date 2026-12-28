@@ -122,6 +122,12 @@ muse/
 
 ---
 
+## 社区
+
+欢迎在 [LINUX DO](https://linux.do) 社区交流讨论与反馈建议。
+
+---
+
 ## 开源协议
 
 基于 **Apache License 2.0** 开源，详见 [LICENSE](LICENSE)、[NOTICE](NOTICE) 与 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。协议核心与无障碍执行引擎衍生自 [notef-neighbor/musedive-android](https://github.com/notef-neighbor/musedive-android) 和 [facebookincubator/muse-gadget-sdk](https://github.com/facebookincubator/muse-gadget-sdk)，双端界面、离线扫码与图标均为原创实现。
